@@ -1,14 +1,65 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Rowpad: a calm row counter for knitting and crochet</title>
-<meta name="description" content="Rowpad is a calm row counter for knitting and crochet. Tap anywhere to add a row. No Rowpad account required. No tracking.">
-<link rel="stylesheet" href="style.css"></head>
-<body><main>
-<header><a href="./">Rowpad</a></header>
+<meta name="apple-itunes-app" content="app-id=6826969217">
+<link rel="canonical" href="https://joe-simo.github.io/rowpad/">
+<title>Rowpad | Row counter for knitting and crochet</title>
+<meta name="description" content="Tap to count rows and follow pattern repeats. One project is free, and Pro is an optional one-time purchase.">
+<style>:root{--bg:#f7f1ea;--surface:#fffdfa;--ink:#241a17;--muted:#5f514b;--accent:#97412c;--on:#ffffff;--band:#efdfd4;--line:#d9bfb2}@media(prefers-color-scheme:dark){:root{--bg:#181412;--surface:#241d1a;--ink:#f7f0ea;--muted:#c2b3ab;--accent:#f09a80;--on:#181412;--band:#2a1f1b;--line:#4a3830}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:1.0625rem/1.55 -apple-system,BlinkMacSystemFont,system-ui,sans-serif;overflow-wrap:break-word}
+a{color:var(--accent);text-underline-offset:4px}a:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.skip{position:absolute;left:-999rem;background:var(--surface);padding:.75rem 1rem}.skip:focus{left:1rem;top:1rem;z-index:2}
+.wrap{max-width:70rem;margin:0 auto;padding:0 1.25rem}
+.brand{display:inline-flex;align-items:center;gap:.7rem;min-height:56px;font-weight:700;font-size:1.15rem;color:var(--ink);text-decoration:none}
+.hero{display:grid;grid-template-columns:minmax(0,1fr);gap:2.5rem;padding-top:.5rem;padding-bottom:3rem}
+h1{font-size:clamp(1.85rem,1.1rem + 3.6vw,3.9rem);line-height:1.06;margin:.25rem 0 .75rem;text-wrap:balance;overflow-wrap:anywhere}
+h2{font-size:clamp(1.6rem,1.2rem + 1.6vw,2.5rem);line-height:1.12;margin:0 0 1rem;text-wrap:balance}
+h3{font-size:1.25rem;margin:0 0 .5rem}p{margin:0 0 1rem;max-width:34rem}
+.lead{font-size:clamp(1rem,.9rem + .5vw,1.35rem);color:var(--muted)}
+.cta{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:.6rem 1.25rem;border-radius:12px;background:var(--accent);color:var(--on);font-weight:700;text-decoration:none;text-align:center}
+.cta:hover{text-decoration:underline}
+.alt{display:flex;align-items:center;min-height:44px}
+.offer{margin-top:1rem;padding-top:1rem;border-top:1px solid var(--line)}.offer p{margin:0 0 .25rem}
+figure{margin:0;text-align:center}figure img{display:block;width:100%;max-width:21rem;height:auto;margin:0 auto;border-radius:2.4rem;border:1px solid var(--line);box-shadow:0 24px 48px -24px rgb(0 0 0/.45)}
+figcaption{font-size:.875rem;color:var(--muted);margin:.9rem auto 0;max-width:21rem}
+.stage{background:var(--band);padding:2rem 1rem 1.5rem;border-radius:32px}
+.story{background:var(--surface);border-block:1px solid var(--line);padding:3.5rem 0}
+.story .wrap{display:grid;gap:2.5rem}.story p{color:var(--muted)}
+.gallery{display:grid;gap:2rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,15rem),1fr));align-items:start}
+.pricing{padding-top:3.5rem;padding-bottom:1rem}
+.plans{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,19rem),1fr))}
+.plans>div{background:var(--surface);border:1px solid var(--line);padding:1.5rem}
+.plans ul{list-style:none;padding:0;margin:0}.plans li{padding:.3rem 0}
+.note{color:var(--muted);margin-top:1.5rem;max-width:44rem}
+.again{display:flex;flex-wrap:wrap;align-items:center;gap:.25rem 1.5rem;margin:1.5rem 0 1rem}.alt{font-size:.95rem}
+footer{padding-top:1.5rem;padding-bottom:3rem;color:var(--muted);font-size:.9rem}
+nav{display:flex;flex-wrap:wrap;gap:0 1.5rem}nav a{display:inline-flex;align-items:center;min-height:44px}
+@media(min-width:52rem){.hero{grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);align-items:center;gap:4rem;padding-top:2rem;padding-bottom:4.5rem}.story .wrap{grid-template-columns:.8fr 1.2fr;gap:4rem;align-items:center}}
+@media(max-width:22rem){.wrap{padding:0 1rem}}
+h1,h2{font-family:ui-serif,"New York",Georgia,serif}.stage{border-radius:48% 48% 24px 24px/18% 18% 24px 24px;border:2px dashed var(--line)}.plans>div{border:2px dashed var(--line)}@media(min-width:52rem){.hero .stage{order:-1}}</style>
+</head>
+<body><a class="skip" href="#main">Skip to main content</a>
+<header class="wrap"><a class="brand" href="./">Rowpad</a></header>
+<main id="main" tabindex="-1">
+<div class="hero wrap">
+<div>
 <h1>Count rows. Keep your place.</h1>
-<p class="lead">A calm row counter for knitting and crochet. Tap anywhere to add a row, track pattern repeats and targets, and keep every project where you left it.</p>
-<p>No Rowpad account required. No ads. No tracking. Your projects are stored on your device. iCloud Sync is on by default for Rowpad Pro on iPhone and iPad. It requires iCloud to be available. You can turn it off in Rowpad's Settings.</p>
-<p><a href="https://apps.apple.com/app/id6826969217">Rowpad for iPhone and iPad on the App Store</a></p>
-<nav><a href="support/">Support</a><a href="privacy/">Privacy Policy</a></nav>
-<footer>&copy; 2026 Joseph Simo</footer>
-</main></body></html>
+<p class="lead">Tap anywhere to add a row. See where you are in the pattern repeat and how many rows are left.</p>
+<a class="cta" href="https://apps.apple.com/app/id6826969217">View Rowpad on the App Store</a>
+
+<div class="offer"><p><strong>Free includes one project with its pattern.</strong></p><p>Pro adds unlimited projects and extra counters.</p></div>
+</div>
+<div class="stage"><figure><img src="shots/counter-440.png" srcset="shots/counter-440.png 440w, shots/counter-880.png 880w" sizes="(min-width: 25rem) 21rem, 85vw" width="440" height="956" fetchpriority="high" alt="Rowpad counter for a cardigan at row 47 of 120, row 7 of 8 in the sixth repeat, with counters for decreases and color rows"><figcaption>Sample project. The two small counters need Rowpad Pro.</figcaption></figure></div>
+</div>
+<section class="story" aria-labelledby="proof"><div class="wrap">
+<div><h2 id="proof">A place for each thing on your needles</h2><p>Set a pattern repeat to see the row you are on inside it. Set a target to see how many rows are left.</p><p>With Pro, each project keeps its own count, so switching from a cardigan to a beanie does not mean writing numbers down.</p></div>
+<div class="gallery"><figure><img src="shots/projects-440.png" srcset="shots/projects-440.png 440w, shots/projects-880.png 880w" sizes="(min-width: 25rem) 21rem, 85vw" width="440" height="956" loading="lazy" alt="Rowpad project list with a cardigan at row 47, a blanket at row 13 and a beanie at row 31"><figcaption>Sample projects. More than one project needs Rowpad Pro.</figcaption></figure></div>
+</div></section>
+<section class="pricing wrap" aria-labelledby="plans"><h2 id="plans">Free and Pro</h2>
+<div class="plans"><div><h3>Free</h3><ul><li>One project</li><li>Row counting with repeats and targets</li><li>A PDF or photo pattern for your project</li></ul></div><div><h3>Pro, a one-time purchase</h3><ul><li>Unlimited projects</li><li>Extra counters for decreases and color changes</li><li>Lock Screen counter</li><li>Widgets</li><li>Siri</li></ul></div></div>
+<p class="note">No Rowpad account required. No ads. No tracking. Your projects are stored on your device. iCloud Sync is on by default for Rowpad Pro on iPhone and iPad. It requires iCloud to be available. You can turn it off in Rowpad's Settings.</p>
+<div class="again"><a class="cta" href="https://apps.apple.com/app/id6826969217">View Rowpad on the App Store</a></div>
+</section>
+</main>
+<footer class="wrap"><nav aria-label="Help and privacy"><a href="support/">Support</a><a href="privacy/">Privacy Policy</a></nav>&copy; 2026 Joseph Simo</footer>
+</body></html>
